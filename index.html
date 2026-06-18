@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no" />
+  <title>O Encontro das Marés — Samuel & Bia</title>
+  <meta name="description" content="Nossa história contada em figurinhas." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- ============ PARTICLES BACKGROUND ============ -->
+  <canvas id="particles-canvas"></canvas>
+
+  <!-- ============ TELA 1: CAPA DO ÁLBUM ============ -->
+  <section id="cover" class="screen active">
+    <div class="cover-content">
+      <div class="cover-wave" aria-hidden="true">🌊</div>
+      <h1 class="cover-title">O Encontro das Marés</h1>
+      <p class="cover-subtitle">Samuel &amp; Bia</p>
+      <div class="cover-line" aria-hidden="true"></div>
+      <button id="btn-open-album" class="btn-glass" type="button">
+        <span>Abrir o Álbum</span>
+        <svg class="btn-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M5 12h14M12 5l7 7-7 7"/>
+        </svg>
+      </button>
+    </div>
+  </section>
+
+  <!-- ============ TELA 2: ÁLBUM + PACOTINHOS ============ -->
+  <section id="album-screen" class="screen">
+    <!-- Header -->
+    <header class="album-header">
+      <h2 class="album-header-title">Nosso Álbum</h2>
+      <p class="album-header-sub">Abra os pacotinhos e cole as figurinhas</p>
+    </header>
+
+    <!-- Album Book -->
+    <div class="album-wrapper">
+      <div class="album-book" id="album-book">
+        <!-- Slot 1 -->
+        <div class="sticker-slot" data-slot="1" id="slot-1">
+          <div class="slot-empty">
+            <span class="slot-number">#1</span>
+            <span class="slot-hint">05/04</span>
+          </div>
+          <div class="slot-filled hidden">
+            <div class="slot-image-wrap">
+              <img class="slot-image" src="assets/stickers/1.jpeg" alt="No Musical" loading="lazy" />
+            </div>
+            <p class="slot-caption">05/04 — Nossa primeira foto e você nem sabia</p>
+          </div>
+        </div>
+
+        <!-- Slot 2 -->
+        <div class="sticker-slot" data-slot="2" id="slot-2">
+          <div class="slot-empty">
+            <span class="slot-number">#2</span>
+            <span class="slot-hint">06/04</span>
+          </div>
+          <div class="slot-filled hidden">
+            <div class="slot-image-wrap">
+              <img class="slot-image" src="assets/stickers/2.png" alt="Primeira Mensagem" loading="lazy" />
+            </div>
+            <p class="slot-caption">06/04 — Nossa primeira conversa, aqui você estava com ranço de mim</p>
+          </div>
+        </div>
+
+        <!-- Slot 3 -->
+        <div class="sticker-slot" data-slot="3" id="slot-3">
+          <div class="slot-empty">
+            <span class="slot-number">#3</span>
+            <span class="slot-hint">23/05</span>
+          </div>
+          <div class="slot-filled hidden">
+            <div class="slot-image-wrap">
+              <img class="slot-image" src="assets/stickers/3.jpeg" alt="Primeira Saída" loading="lazy" />
+            </div>
+            <p class="slot-caption">23/05 — Depois de quase 50 dias, resolvi te chamar pra sair (demorei né?)</p>
+          </div>
+        </div>
+
+        <!-- Slot 4 -->
+        <div class="sticker-slot" data-slot="4" id="slot-4">
+          <div class="slot-empty">
+            <span class="slot-number">#4</span>
+            <span class="slot-hint">03/06</span>
+          </div>
+          <div class="slot-filled hidden">
+            <div class="slot-image-wrap">
+              <img class="slot-image" src="assets/stickers/4.jpeg" alt="Segunda Saída" loading="lazy" />
+            </div>
+            <p class="slot-caption">03/06 — Você me fez ir a uma aula de pilates, fui só pra te ver (odeio pilates)</p>
+          </div>
+        </div>
+
+        <!-- Slot 5 -->
+        <div class="sticker-slot" data-slot="5" id="slot-5">
+          <div class="slot-empty">
+            <span class="slot-number">#5</span>
+            <span class="slot-hint">11/06</span>
+          </div>
+          <div class="slot-filled hidden">
+            <div class="slot-image-wrap">
+              <img class="slot-image" src="assets/stickers/5.jpeg" alt="Terceira Saída" loading="lazy" />
+            </div>
+            <p class="slot-caption">11/06 — O dia que admirei você ser tão linda mesmo depois de um dia intenso de trabalho</p>
+          </div>
+        </div>
+
+        <!-- Slot 6 -->
+        <div class="sticker-slot" data-slot="6" id="slot-6">
+          <div class="slot-empty">
+            <span class="slot-number">#6</span>
+            <span class="slot-hint">12/06</span>
+          </div>
+          <div class="slot-filled hidden">
+            <div class="slot-image-wrap">
+              <img class="slot-image" src="assets/stickers/6.jpeg" alt="Encontro com os Amigos" loading="lazy" />
+            </div>
+            <p class="slot-caption">12/06 — Primeira saída com os amigos, descobri seu bom gosto para forró</p>
+          </div>
+        </div>
+
+        <!-- Slot 7 -->
+        <div class="sticker-slot" data-slot="7" id="slot-7">
+          <div class="slot-empty">
+            <span class="slot-number">#7</span>
+            <span class="slot-hint">12/06</span>
+          </div>
+          <div class="slot-filled hidden">
+            <div class="slot-image-wrap">
+              <img class="slot-image" src="assets/stickers/7.jpeg" alt="Nossa Foto com os Amigos" loading="lazy" />
+            </div>
+            <p class="slot-caption">12/06 — Nossa primeira foto juninos, esse mês vai ter mais algumas assim haha</p>
+          </div>
+        </div>
+
+        <!-- Slot 8 — ESPECIAL (locked) -->
+        <div class="sticker-slot special-slot" data-slot="8" id="slot-8">
+          <div class="slot-empty">
+            <span class="slot-lock">🔒</span>
+            <span class="slot-number">#8</span>
+            <span class="slot-hint">18/06</span>
+          </div>
+          <div class="slot-filled hidden">
+            <div class="slot-image-wrap">
+              <img class="slot-image" src="assets/stickers/8.svg" alt="Figurinha Especial" loading="lazy" />
+            </div>
+            <p class="slot-caption">💌</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Pack Tray — Bandeja de pacotinhos e inventário -->
+    <div class="tray" id="tray">
+      <div class="tray-section">
+        <span class="tray-label">📦 Pacotinhos</span>
+        <div class="tray-items" id="packs-container">
+          <button class="pack" data-pack="1" type="button" aria-label="Abrir pacotinho 1"><span class="pack-num">1</span></button>
+          <button class="pack" data-pack="2" type="button" aria-label="Abrir pacotinho 2"><span class="pack-num">2</span></button>
+          <button class="pack" data-pack="3" type="button" aria-label="Abrir pacotinho 3"><span class="pack-num">3</span></button>
+          <button class="pack" data-pack="4" type="button" aria-label="Abrir pacotinho 4"><span class="pack-num">4</span></button>
+          <button class="pack" data-pack="5" type="button" aria-label="Abrir pacotinho 5"><span class="pack-num">5</span></button>
+          <button class="pack" data-pack="6" type="button" aria-label="Abrir pacotinho 6"><span class="pack-num">6</span></button>
+          <button class="pack" data-pack="7" type="button" aria-label="Abrir pacotinho 7"><span class="pack-num">7</span></button>
+        </div>
+      </div>
+      <div class="tray-section" id="inventory-section">
+        <span class="tray-label">🃏 Figurinhas</span>
+        <div class="tray-items" id="inventory"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ OVERLAY: ABRIR PACOTE ============ -->
+  <div id="pack-overlay" class="overlay hidden" role="dialog" aria-modal="true">
+    <div class="pack-reveal">
+      <p class="reveal-instruction" id="reveal-instruction">Toque para abrir</p>
+      <div class="pack-card" id="pack-card">
+        <div class="pack-card-inner">
+          <!-- Frente: pacote fechado -->
+          <div class="pack-card-front">
+            <div class="pack-seal">
+              <span class="pack-seal-icon">📦</span>
+              <span class="pack-seal-num" id="pack-seal-num">1</span>
+            </div>
+          </div>
+          <!-- Verso: figurinha revelada -->
+          <div class="pack-card-back">
+            <img class="reveal-image" id="reveal-image" src="" alt="" />
+            <p class="reveal-title" id="reveal-title"></p>
+          </div>
+        </div>
+      </div>
+      <button class="btn-glass btn-collect hidden" id="btn-collect" type="button">
+        <span>Guardar Figurinha</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- ============ OVERLAY: DESBLOQUEIO ESPECIAL ============ -->
+  <div id="special-unlock" class="overlay hidden" role="dialog" aria-modal="true">
+    <div class="special-content">
+      <div class="special-stars" aria-hidden="true">✨</div>
+      <p class="special-text">Uma figurinha especial<br/>foi desbloqueada...</p>
+      <div class="pack-card golden" id="special-pack-card">
+        <div class="pack-card-inner">
+          <div class="pack-card-front golden-front">
+            <div class="pack-seal golden-seal">
+              <span class="pack-seal-icon">⭐</span>
+              <span class="pack-seal-num">★</span>
+            </div>
+          </div>
+          <div class="pack-card-back">
+            <img class="reveal-image" id="special-reveal-image" src="assets/stickers/8.svg" alt="Figurinha Especial" />
+            <p class="reveal-title">💌 Figurinha Premiada</p>
+          </div>
+        </div>
+      </div>
+      <p class="special-instruction" id="special-instruction">Toque para abrir</p>
+      <button class="btn-glass btn-collect golden hidden" id="btn-collect-special" type="button">
+        <span>Guardar Figurinha Premiada</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- ============ TELA 3: GRANDE FINALE ============ -->
+  <section id="finale" class="screen">
+    <div class="finale-content" id="finale-content">
+      <!-- Envelope / Carta -->
+      <div class="letter-container" id="letter-container">
+        <div class="envelope" id="envelope">
+          <div class="envelope-flap"></div>
+          <div class="envelope-body">
+            <div class="letter-paper" id="letter-paper">
+              <p class="letter-text">Agora, leia a carta...</p>
+              <div class="letter-divider"></div>
+              <p class="letter-date">18 de Junho de 2026</p>
+              <div class="letter-heart">💌</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Botão para avançar ao pedido -->
+      <div class="read-action-container hidden" id="read-action-container" style="margin-top: 32px; display: flex; justify-content: center;">
+        <button class="btn-yes" id="btn-done-reading" type="button">
+          Terminei de ler <span class="btn-emoji">📖</span>
+        </button>
+      </div>
+
+      <!-- Pedido Container -->
+      <div class="proposal-container hidden" id="proposal-container" style="text-align: center; margin-bottom: 24px;">
+        <h2 class="letter-text" style="font-size: clamp(2.2rem, 6vw, 3.2rem); margin-bottom: 8px;">Namora comigo?</h2>
+      </div>
+
+      <!-- Botões de resposta -->
+      <div class="finale-buttons hidden" id="finale-buttons">
+        <button class="btn-yes" id="btn-sim" type="button">
+          Sim! <span class="btn-emoji">🤍</span>
+        </button>
+        <button class="btn-yes golden" id="btn-sim-certeza" type="button">
+          Sim, com certeza! <span class="btn-emoji">💛</span>
+        </button>
+        <button class="btn-no" id="btn-nao" type="button">
+          Não <span class="btn-emoji">💔</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mensagem de aceitação -->
+    <div class="accepted-screen hidden" id="accepted-screen">
+      <div class="accepted-content">
+        <h2 class="accepted-title">Nosso álbum agora está completo!</h2>
+        <p class="accepted-emoji">🌊💕</p>
+        <p class="accepted-date">18 de Junho de 2026</p>
+        <div class="accepted-stamp">
+          <span>Oficialmente</span>
+          <strong>Namorando</strong>
+          <span>desde 18/06/2026</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONFETTI CANVAS ============ -->
+  <canvas id="confetti-canvas"></canvas>
+
+  <!-- ============ FLYING STICKER (usado para animação de voo) ============ -->
+  <div id="flying-sticker" class="flying-sticker hidden">
+    <img id="flying-sticker-img" src="" alt="" />
+  </div>
+
+  <!-- Botão Discreto de Reiniciar -->
+  <button id="btn-reset-discreet" class="btn-reset-discreet" title="Reiniciar Álbum" aria-label="Reiniciar de forma discreta">↻</button>
+
+  <!-- Scripts -->
+  <script src="js/particles.js"></script>
+  <script src="js/confetti.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
